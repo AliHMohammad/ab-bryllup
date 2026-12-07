@@ -106,7 +106,7 @@ export const program: ProgramItem[] = [
     confirmed: true,
   },
   {
-    time: '18:30',
+    time: '18:00',
     title: { da: 'Middag', en: 'Dinner' },
     description: {
       da: 'Der serveres aftensmad.',
@@ -115,7 +115,7 @@ export const program: ProgramItem[] = [
     confirmed: true,
   },
   {
-    time: '20:00',
+    time: '20:30',
     title: { da: 'Bryllupskage', en: 'Wedding cake' },
     description: {
       da: 'Vi skærer kagen, efterfulgt af mere musik og dans.',
